@@ -1,55 +1,36 @@
 ---
-const title = "Saugata Chatterjee";
+import Layout from '../layouts/Layout.astro';
 ---
 
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title}</title>
-    <meta name="description" content="Select a professional context." />
-  </head>
+<Layout title="Saugata Chatterjee">
+  <section class="hero">
+    <h1 class="hero-title">Saugata Chatterjee</h1>
+    <p class="hero-subtitle">Choose the context you are here for.</p>
+  </section>
 
-  <body>
-    <main>
-      <h1>Saugata Chatterjee</h1>
+  <div class="grid">
+    <a href="https://ai.saugatachatterjee.com" class="card">
+      <h2 class="card-title">AI Systems Architecture</h2>
+      <p class="card-desc">
+        System-level analysis of AI deployments, focused on architecture,
+        integration boundaries, failure modes, and long-term reliability.
+      </p>
+    </a>
 
-      <p>Select the relevant context:</p>
+    <a href="https://quant.saugatachatterjee.com" class="card">
+      <h2 class="card-title">Quantitative Research</h2>
+      <p class="card-desc">
+        Exploratory quantitative research and methodological development,
+        oriented toward collaboration rather than commercialization.
+      </p>
+    </a>
 
-      <ul>
-        <li>
-          <a href="https://ai.saugatac.com">
-            AI Systems Architecture
-          </a>
-          <br />
-          <small>
-            Architectural analysis of AI systems in production: boundaries,
-            integration pressure, failure modes, and long-term reliability.
-          </small>
-        </li>
-
-        <li>
-          <a href="https://quant.saugatac.com">
-            Quantitative Research
-          </a>
-          <br />
-          <small>
-            Exploratory quantitative research and collaboration-oriented work.
-          </small>
-        </li>
-
-        <li>
-          <a href="https://music.saugatac.com">
-            Indian Classical Sitar
-          </a>
-          <br />
-          <small>
-            Raga-based sitar practice and performance focused on depth, bhava,
-            and meditative continuity.
-          </small>
-        </li>
-      </ul>
-    </main>
-  </body>
-</html>
+    <a href="https://music.saugatachatterjee.com" class="card">
+      <h2 class="card-title">Indian Classical Sitar</h2>
+      <p class="card-desc">
+        Raga-based sitar music grounded in the Indian classical tradition,
+        oriented toward depth, serenity, and sustained listening.
+      </p>
+    </a>
+  </div>
+</Layout>
