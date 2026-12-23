@@ -5,6 +5,14 @@
 !.gitignore
 !README.md
 
+# Needed by Cloudflare to install and build the site
+!astro.config.mjs
+!package.json
+!package-lock.json
+!tsconfig.json
+!public/
+!public/**
+
 !src/
 !src/**/
 !src/**/*.astro

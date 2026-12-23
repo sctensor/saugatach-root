@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Saugata Chatterjee">
+<defs>
+    <style>
+        :root { color-scheme: light dark; }
+        .ink { stroke: #0b0d12; }
+        @media (prefers-color-scheme: dark) {
+        .ink { stroke: #f2f4f8; }
+        }
+    </style>
+</defs>
+
+<!-- Outer ring -->
+<circle cx="64" cy="64" r="44" fill="none" class="ink" stroke-width="8" stroke-linecap="round"/>
+
+<!-- Hub -->
+<circle cx="64" cy="64" r="7" class="ink" fill="none" stroke-width="6"/>
+
+<!-- Three routes (120° apart) -->
+<line x1="64" y1="64" x2="64" y2="24" class="ink" stroke-width="7" stroke-linecap="round"/>
+<line x1="64" y1="64" x2="98.64" y2="84" class="ink" stroke-width="7" stroke-linecap="round"/>
+<line x1="64" y1="64" x2="29.36" y2="84" class="ink" stroke-width="7" stroke-linecap="round"/>
+
+<!-- End nodes -->
+<circle cx="64" cy="24" r="6.5" class="ink" fill="none" stroke-width="6"/>
+<circle cx="98.64" cy="84" r="6.5" class="ink" fill="none" stroke-width="6"/>
+<circle cx="29.36" cy="84" r="6.5" class="ink" fill="none" stroke-width="6"/>
+</svg>
